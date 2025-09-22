@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tuğçe & Tayfur - Davetiye</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main id="site">
+  <!-- 1. Sayfa -->
+  <section id="page1" class="page cover" aria-label="Davet">
+    <div class="bg" style="background-image:url('ahlar_koprusu.png')"></div>
+    <div class="content center">
+      <h1 class="names">Tuğçe &amp; Tayfur</h1>
+      <p class="lead">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+    </div>
+    <div class="scroll-hint">Detaylar için aşağı kaydırınız.</div>
+  </section>
+
+  <!-- 2. Sayfa -->
+  <section id="page2" class="page info" aria-label="Düğün Bilgileri">
+    <div class="bg" style="background-image:url('cerceve.jpg')"></div>
+    <div class="content center">
+      <div class="info-box">
+        <h2>Düğün Bilgileri</h2>
+        <p><strong>Adres:</strong> Ezo Davet Salonu<br/>Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul</p>
+        <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi<br/><strong>Saat:</strong> 19:00 - <strong>Nikah:</strong> 19:15</p>
+        <p><strong>Not:</strong> Nikah 19:15'te.</p>
+        <div class="actions">
+          <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Denizköşkler+Dr.+Sadık+Ahmet+Cd.+No:35+Avcılar" target="_blank" rel="noopener">Yol Tarifi</a>
+          <div id="countdown" class="countdown" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Sayfa -->
+  <section id="page3" class="page rsvp" aria-label="Katılım Bildirimi">
+    <div class="bg" style="background-image:url('isteme.jpg')"></div>
+    <div class="content bottom">
+      <div class="form-card" role="region" aria-labelledby="rsvpTitle">
+        <h3 id="rsvpTitle">Katılım Bildirimi</h3>
+
+        <!-- FormSubmit form - method POST attribute present -->
+        <form id="katilimForm" action="https://formsubmit.co/tt16052025@gmail.com" method="POST" autocomplete="on">
+          <input type="hidden" name="_captcha" value="false">
+          <label>Adınız Soyadınız:
+            <input type="text" name="Ad Soyad" placeholder="Adınız Soyadınız" required>
+          </label>
+          <label>Katılımcı Sayısı:
+            <input type="number" name="Katılımcı Sayısı" placeholder="Katılımcı Sayısı" required min="1">
+          </label>
+          <input type="hidden" name="_subject" value="Düğün Katılım Bildirimi">
+          <div class="form-actions">
+            <button type="submit" class="btn green">Gönder</button>
+          </div>
+        </form>
+
+        <div id="tesekkurMesaji" style="display:none;" class="thankyou">
+          <p>Teşekkürler. Düğünde görüşürüz 🎉</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
